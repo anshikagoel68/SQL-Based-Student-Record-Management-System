@@ -73,7 +73,8 @@ FROM Students S
 JOIN Scores Sc ON S.StudentID = Sc.StudentID
 GROUP BY S.Name
 ORDER BY AvgMarks DESC;
-SELECT * FROM Students;
+
+
 
 
 
